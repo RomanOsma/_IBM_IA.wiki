@@ -1,3 +1,3 @@
-- [[Inicio|Home]]
-- [[Instalación|Instalacion]]
-- [[Uso Básico|Uso-Básico]]
+- [[Inicio|Home.md]]
+- [[Instalación|Instalacion.md]]
+- [[Uso Básico|Uso Básico]]
