@@ -1,5 +1,3 @@
-— [Inicio|(Inicio)]
-
-— [Instalación|(Instalacion)]
-
-— [Uso_Básico|(Uso_Basico)]
+- [[Inicio|Home]]
+- [[Instalación|Instalacion]]
+- [[Uso Básico|Uso-Básico]]
