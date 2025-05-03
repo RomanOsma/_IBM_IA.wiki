@@ -1,3 +1,3 @@
 ---
-📂 [Repositorio Principal](https://github.com/RomanOsma/JBM_IA) | ✉️ **Contacto**: tucorreo@example.com  
+📂 [Repositorio Principal](https://github.com/RomanOsma/) | ✉️ **Contacto**: Romanosma@gmail.com
 *Wiki mantenida por el equipo JBM_IA*
