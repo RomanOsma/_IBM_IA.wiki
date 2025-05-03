@@ -1,5 +1,5 @@
 — [[Inicio|Home]]
 
-— [[Instalación|Instalación]]
+— [[Instalación|Instalacion]]
 
 — [[Uso Básico|Uso-Básico]]
