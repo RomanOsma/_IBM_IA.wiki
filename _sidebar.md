@@ -1,5 +1,5 @@
-— [[Inicio|Home]]
+— [[Inicio|(https://github.com/RomanOsma/_IBM_IA/wiki/Inicio.md#-Inicio%C3%B3n)]
 
-— [[Instalación|[Instalación]]]
+— [[Instalación|(https://github.com/RomanOsma/_IBM_IA/wiki/Instalacion.md#-Instalacion)]]
 
-— [[Uso Básico|Uso-Básico]]
+— [[Uso_Básico|(https://github.com/RomanOsma/_IBM_IA/wiki/Uso_Básico.md#-Uso_Básico)]
