@@ -1,4 +1,4 @@
-# 📥 Instalación
+# 📥 Instalacion
 
 Sigue estos pasos para poner a punto el entorno:
 
