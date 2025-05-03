@@ -1,4 +1,4 @@
-— [[Inicio|(https://github.com/RomanOsma/_IBM_IA/wiki/Inicio.md#-Inicio%C3%B3n)]
+— [[Inicio|(https://github.com/RomanOsma/_IBM_IA/wiki/Inicio.md#-Inicio)]
 
 — [[Instalación|(https://github.com/RomanOsma/_IBM_IA/wiki/Instalacion.md#-Instalacion)]]
 
