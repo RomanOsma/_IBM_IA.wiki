@@ -1,4 +1,4 @@
-# 🚀 Uso Básico
+# 🚀 Uso Basico
 
 Este es un ejemplo mínimo para arrancar con **MiProyecto**:
 
