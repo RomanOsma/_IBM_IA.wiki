@@ -1,3 +1,3 @@
 - [[Inicio|Home]]
-- [[Instalación|Instalacion]]  <!-- Nombre del archivo: Instalacion.md -->
-- [[Uso Básico|Uso-Básico]]    <!-- Nombre del archivo: Uso-Básico.md (con guion) -->
+- [[Instalación|Instalacion]]
+- [[Uso Básico|Uso-Básico]]
