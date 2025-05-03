@@ -1,3 +1,3 @@
-- [[Inicio]|[(https://github.com/RomanOsma/_IBM_IA/wiki/Inicio.md)]]
-- [[Instalacion]|[(https://github.com/RomanOsma/_IBM_IA/wiki/Instalacion.md)]]
-- [[UsoBasico]|[(https://github.com/RomanOsma/_IBM_IA/wiki/Uso-B%C3%A1sico)]]
+- [Inicio]|(https://github.com/RomanOsma/_IBM_IA/wiki/Inicio.md#-inicio)
+- [Instalacion]|(https://github.com/RomanOsma/_IBM_IA/wiki/Instalacion.md#-instalacion)
+- [UsoBasico]|[(https://github.com/RomanOsma/_IBM_IA/wiki/UsoBasico)
